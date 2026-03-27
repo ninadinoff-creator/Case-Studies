@@ -6,7 +6,6 @@ const imgImage126 = "https://www.figma.com/api/mcp/asset/1ad25228-b53d-4918-a8ca
 const imgImage127 = "https://www.figma.com/api/mcp/asset/7b1e0787-57a2-4573-8178-e2e7af3d4185";
 const imgImage128 = "https://www.figma.com/api/mcp/asset/297c6082-d3b9-443c-a730-cf03554e27f3";
 const imgImage129 = "https://www.figma.com/api/mcp/asset/569c0be0-6d0f-448e-b734-4f149879508a";
-const imgProseCartDemo1 = "https://www.figma.com/api/mcp/asset/0f2e8a65-dc9a-4333-98af-88559d4dcb36";
 
 /* ------------------------------------------------------------------ */
 /*  Reusable tiny components                                          */
