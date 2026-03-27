@@ -660,6 +660,7 @@ export default function ProseCartCaseStudy() {
                     unlocks a cart that can handle multiple product categories,
                     setting the foundation for Prose's next phase of growth.
                   </p>
+                  <br />
                   <p>Covered in a separate case study.</p>
                 </div>
               </div>
